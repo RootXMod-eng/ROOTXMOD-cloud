@@ -1,0 +1,4 @@
+import { ArrowDownToLine, ArrowUpRight, Sparkles } from 'lucide-react';
+export function AppCard({ app, featured = false }: { app: { name: string; category: string; version: string; size: string; color: string; icon: string; description: string }; featured?: boolean }) {
+  return <article className={`app-card tone-${app.color} ${featured ? 'featured-card' : ''}`}><div className="app-card-top"><div className="app-icon">{app.icon}</div><span className="category-tag">{app.category}</span><button aria-label={`More about ${app.name}`} className="more-button"><ArrowUpRight size={17}/></button></div><h3>{app.name}</h3><p>{app.description}</p><div className="app-meta"><span>v{app.version}</span><span className="meta-dot"/><span>{app.size}</span></div><button className="download-button"><ArrowDownToLine size={16}/> Download APK <Sparkles size={14}/></button></article>;
+}

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /my-space
+Disallow: /trash
+Disallow: /admin
+Disallow: /api/
